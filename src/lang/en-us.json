@@ -1,4 +1,47 @@
 {
     "title": "PlainForge",
-    "welcome_message": "Welcome — we build clear, modern websites that speak for your business."
+    "tagline": "Plain, simple websites. Forged with care.",
+    "scroll_cue": "Scroll",
+    "back_to_top": "Back to top",
+    "nav_label": "Primary",
+    "toc_label": "On this page",
+    "about": {
+        "title": "About us",
+        "nav": "About",
+        "lead": "PlainForge is a small group of builders who believe the web works best when it gets out of the way.",
+        "body": "We keep our websites plain on purpose: clear type, honest layouts, and only the motion that helps. No clutter, no noise, just what you came for.",
+        "principles": [
+            { "title": "Plain", "text": "Neutral colors and clear words. Nothing that competes with the content." },
+            { "title": "Simple", "text": "Every element earns its place. If it isn't needed, it isn't there." },
+            { "title": "Considered", "text": "Small details and quiet animations, done carefully." }
+        ]
+    },
+    "projects": {
+        "title": "Projects",
+        "nav": "Projects",
+        "lead": "What we're working on, straight from our GitHub.",
+        "loading": "Loading projects…",
+        "error": "Couldn't load projects right now.",
+        "empty": "Nothing public yet. Check back soon.",
+        "no_description": "No description yet.",
+        "updated": "Updated",
+        "repo_link": "Repository",
+        "site_link": "Project",
+        "no_site": "Project link coming soon",
+        "view_all": "See everything on GitHub"
+    },
+    "members": {
+        "title": "Members",
+        "nav": "Members",
+        "lead": "The people behind PlainForge."
+    },
+    "socials": {
+        "title": "Our socials",
+        "nav": "Socials",
+        "lead": "We keep it to one place. Follow along, open an issue, or say hi.",
+        "github_label": "GitHub",
+        "github_handle": "github.com/PlainForge",
+        "github_url": "https://github.com/PlainForge"
+    },
+    "footer": "Kept plain on purpose."
 }
