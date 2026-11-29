@@ -41,6 +41,7 @@ export const PROJECTS: Record<string, ProjectInfo> = {
   },
   clicky: {
     description: 'A simple clicking game. Sign in, click, and keep your progress.',
+    site: 'clickyio.web.app',
   },
 };
 
