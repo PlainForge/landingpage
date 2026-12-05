@@ -60,5 +60,6 @@ export interface Member {
 export const MEMBERS: Member[] = [
   { login: 'arensagun2', role: 'Owner' },
   { login: 'toribeqr', role: 'Co-Owner'},
-  { login: 'ZenonPadua', role: 'Co-Owner'}
+  { login: 'ZenonPadua', role: 'Co-Owner'},
+  { login: 'jasonthree', role: 'Co-Owner'}
 ];
