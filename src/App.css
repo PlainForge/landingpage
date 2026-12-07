@@ -46,8 +46,11 @@
   padding: 0 1.5rem;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  gap: clamp(0.75rem, 3vw, 2rem);
+}
+
+.topbar-inner nav {
+  margin-left: auto;
 }
 
 .brand {
@@ -90,8 +93,63 @@
   background: currentColor;
 }
 
-@media (max-width: 420px) {
+/* Anvil: the one filled button, so it reads as "leave to the app". */
+.anvil-button {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--fg);
+  border-radius: 999px;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.anvil-button span {
+  transition: transform 0.2s ease;
+}
+
+.anvil-button:hover {
+  background: transparent;
+  color: var(--fg);
+}
+
+.anvil-button:hover span {
+  transform: translate(1px, -1px);
+}
+
+@media (max-width: 520px) {
   .brand-name {
+    display: none;
+  }
+
+  .topbar-inner {
+    padding: 0 1rem;
+  }
+
+  .topbar-links {
+    gap: 0.8rem;
+  }
+
+  .topbar-links a {
+    font-size: 0.85rem;
+  }
+
+  .anvil-button {
+    padding: 0.3rem 0.65rem;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 370px) {
+  .anvil-button span {
     display: none;
   }
 }
@@ -128,6 +186,10 @@
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--faint);
+}
+
+.toc-anvil {
+  margin-top: 1.75rem;
 }
 
 .toc-list {
@@ -318,10 +380,18 @@
 
 /* About */
 
+.principles-title {
+  margin-top: 3rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
 .principles {
   display: grid;
   gap: 1.5rem;
-  margin-top: 3rem;
+  margin-top: 1rem;
 }
 
 @media (min-width: 640px) {

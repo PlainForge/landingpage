@@ -24,8 +24,8 @@ type State =
 
 const CACHE_KEY = 'plainforge:repos';
 const MAX_SHOWN = 6;
-/** Repos not shown as projects (this site itself). */
-const HIDDEN = new Set(['landingpage']);
+/** Repos not shown as projects: this site and the org profile repo. */
+const HIDDEN = new Set(['landingpage', '.github']);
 
 function pick(repos: Repo[]): Repo[] {
   return repos

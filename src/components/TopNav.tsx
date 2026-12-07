@@ -75,8 +75,24 @@ function TopBar({ active, solid }: { active: string | null; solid: boolean }) {
             })}
           </ul>
         </nav>
+        <AnvilButton />
       </div>
     </motion.header>
+  );
+}
+
+function AnvilButton() {
+  return (
+    <a
+      className="anvil-button"
+      href={en.anvil.url}
+      target="_blank"
+      rel="noreferrer"
+      title={en.anvil.title}
+    >
+      {en.anvil.label}
+      <span aria-hidden="true">↗</span>
+    </a>
   );
 }
 
@@ -136,6 +152,9 @@ function TableOfContents({ active }: { active: string | null }) {
           );
         })}
       </ul>
+      <motion.div className="toc-anvil" variants={tocItem}>
+        <AnvilButton />
+      </motion.div>
     </motion.nav>
   );
 }

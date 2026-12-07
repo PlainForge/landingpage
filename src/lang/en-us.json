@@ -1,20 +1,35 @@
 {
     "title": "PlainForge",
-    "tagline": "Plain, simple websites. Forged with care.",
+    "tagline": "We make complicated things simple.",
     "scroll_cue": "Scroll",
     "back_to_top": "Back to top",
     "nav_label": "Primary",
     "toc_label": "On this page",
+    "anvil": {
+        "label": "Anvil",
+        "title": "Open Anvil, our project management app",
+        "url": "https://anvil-plainforge.web.app"
+    },
     "about": {
         "title": "About us",
         "nav": "About",
-        "lead": "PlainForge is a small group of builders who believe the web works best when it gets out of the way.",
-        "body": "We keep our websites plain on purpose: clear type, honest layouts, and only the motion that helps. No clutter, no noise, just what you came for.",
+        "lead": "PlainForge builds tools and software that take hard problems and make them easy to use.",
+        "body": "We believe good software should feel obvious: clear to read, simple to use, and easy to keep up.",
         "principles": [
-            { "title": "Plain", "text": "Neutral colors and clear words. Nothing that competes with the content." },
-            { "title": "Simple", "text": "Every element earns its place. If it isn't needed, it isn't there." },
-            { "title": "Considered", "text": "Small details and quiet animations, done carefully." }
-        ]
+            {
+                "title": "Simplicity first",
+                "text": "If it can be simpler, we make it simpler."
+            },
+            {
+                "title": "Clarity over cleverness",
+                "text": "Code and products that anyone can understand."
+            },
+            {
+                "title": "Built to last",
+                "text": "Solid foundations, without the extra weight."
+            }
+        ],
+        "values_title": "What we value"
     },
     "projects": {
         "title": "Projects",
@@ -27,7 +42,7 @@
         "updated": "Updated",
         "repo_link": "Repository",
         "site_link": "Project",
-        "no_site": "Project link coming soon",
+        "no_site": "Link coming soon",
         "view_all": "See everything on GitHub"
     },
     "members": {
@@ -38,10 +53,10 @@
     "socials": {
         "title": "Our socials",
         "nav": "Socials",
-        "lead": "We keep it to one place. Follow along, open an issue, or say hi.",
+        "lead": "Browse our repositories and try out our projects. Found a bug or have an idea? Open an issue. Contributions are welcome, and pull requests are always appreciated.",
         "github_label": "GitHub",
         "github_handle": "github.com/PlainForge",
         "github_url": "https://github.com/PlainForge"
     },
-    "footer": "Kept plain on purpose."
+    "footer": "Forging the complex into the plain."
 }

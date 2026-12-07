@@ -43,6 +43,9 @@ export const PROJECTS: Record<string, ProjectInfo> = {
     description: 'A simple clicking game. Sign in, click, and keep your progress.',
     site: 'clickyio.web.app',
   },
+  'secret-swap': {
+    description: 'Secret gift swaps for any occasion. Built with React + Vite + Firebase.',
+  }
 };
 
 export interface Member {
@@ -61,5 +64,6 @@ export const MEMBERS: Member[] = [
   { login: 'arensagun2', role: 'Owner' },
   { login: 'toribeqr', role: 'Co-Owner'},
   { login: 'ZenonPadua', role: 'Co-Owner'},
-  { login: 'jasonthree', role: 'Co-Owner'}
+  { login: 'jasonthree', role: 'Co-Owner'},
+  { login: 'iEric0228', role: 'Co-Owner'}
 ];

@@ -31,6 +31,7 @@ function App() {
         <div className="content">
           <Section id={about.id} index={1} title={about.title} lead={en.about.lead}>
             <p className="section-body">{en.about.body}</p>
+            <p className="principles-title">{en.about.values_title}</p>
             <ul className="principles">
               {en.about.principles.map((p) => (
                 <li key={p.title}>
