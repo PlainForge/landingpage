@@ -636,13 +636,29 @@ a.project-link:hover span {
 
 /* Socials */
 
+.social-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 640px) {
+  .social-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.social-list li {
+  display: flex;
+}
+
 .social-card {
+  flex: 1;
   display: flex;
   align-items: center;
   gap: 1.1rem;
-  margin-top: 2.5rem;
   padding: 1.25rem 1.5rem;
-  max-width: 26rem;
+  min-width: 0;
 }
 
 .social-text {
@@ -658,6 +674,7 @@ a.project-link:hover span {
 .social-handle {
   font-size: 0.875rem;
   color: var(--muted);
+  overflow-wrap: anywhere;
 }
 
 /* Footer */

@@ -19,6 +19,25 @@ function GitHubIcon() {
   );
 }
 
+function MailIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      width="28"
+      height="28"
+      aria-hidden="true"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+    </svg>
+  );
+}
+
 function App() {
   return (
     <MotionConfig reducedMotion="user">
@@ -51,21 +70,37 @@ function App() {
           </Section>
 
           <Section id={socials.id} index={4}title={socials.title} lead={en.socials.lead}>
-            <a
-              className="social-card"
-              href={en.socials.github_url}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <GitHubIcon />
-              <span className="social-text">
-                <span className="social-label">{en.socials.github_label}</span>
-                <span className="social-handle">{en.socials.github_handle}</span>
-              </span>
-              <span className="social-arrow" aria-hidden="true">
-                ↗
-              </span>
-            </a>
+            <ul className="social-list">
+              <li>
+                <a
+                  className="social-card"
+                  href={en.socials.github_url}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <GitHubIcon />
+                  <span className="social-text">
+                    <span className="social-label">{en.socials.github_label}</span>
+                    <span className="social-handle">{en.socials.github_handle}</span>
+                  </span>
+                  <span className="social-arrow" aria-hidden="true">
+                    ↗
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a className="social-card" href={`mailto:${en.socials.email}`}>
+                  <MailIcon />
+                  <span className="social-text">
+                    <span className="social-label">{en.socials.email_label}</span>
+                    <span className="social-handle">{en.socials.email}</span>
+                  </span>
+                  <span className="social-arrow" aria-hidden="true">
+                    →
+                  </span>
+                </a>
+              </li>
+            </ul>
           </Section>
 
           <footer className="footer">

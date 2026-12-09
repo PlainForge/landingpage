@@ -53,10 +53,12 @@
     "socials": {
         "title": "Our socials",
         "nav": "Socials",
-        "lead": "Browse our repositories and try out our projects. Found a bug or have an idea? Open an issue. Contributions are welcome, and pull requests are always appreciated.",
+        "lead": "Browse our repositories and try out our projects. Found a bug or have an idea? Open an issue. Contributions are welcome, and pull requests are always appreciated. Want to connect? Send us an email.",
         "github_label": "GitHub",
         "github_handle": "github.com/PlainForge",
-        "github_url": "https://github.com/PlainForge"
+        "github_url": "https://github.com/PlainForge",
+        "email_label": "Email us",
+        "email": "support@plain-forge.com"
     },
     "footer": "Forging the complex into the plain."
 }
