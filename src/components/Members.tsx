@@ -65,7 +65,7 @@ function Members() {
           >
             <img
               className="member-avatar"
-              src={`https://github.com/${m.login}.png?size=160`}
+              src={`https://github.com/${m.login}.png?size=96`}
               alt=""
               width={56}
               height={56}

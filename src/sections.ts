@@ -45,6 +45,9 @@ export const PROJECTS: Record<string, ProjectInfo> = {
   },
   'secret-swap': {
     description: 'Secret gift swaps for any occasion. Built with React + Vite + Firebase.',
+  },
+  'anvil-plainforge': {
+    site: 'https://anvil.plain-forge.com'
   }
 };
 
@@ -65,5 +68,6 @@ export const MEMBERS: Member[] = [
   { login: 'toribeqr', role: 'Co-Owner'},
   { login: 'ZenonPadua', role: 'Co-Owner'},
   { login: 'jasonthree', role: 'Co-Owner'},
-  { login: 'iEric0228', role: 'Co-Owner'}
+  { login: 'iEric0228', role: 'Co-Owner'},
+  { login: 'BlueJello00', role: 'Co-Owner'}
 ];

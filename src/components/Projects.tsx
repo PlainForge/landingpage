@@ -31,7 +31,19 @@ function pick(repos: Repo[]): Repo[] {
   return repos
     .filter((r) => !r.fork && !r.archived && !HIDDEN.has(r.name.toLowerCase()))
     .sort((a, b) => Date.parse(b.pushed_at) - Date.parse(a.pushed_at))
-    .slice(0, MAX_SHOWN);
+    .slice(0, MAX_SHOWN)
+    // Keep only what the cards use; GitHub sends ~80 fields per repo.
+    .map((r) => ({
+      id: r.id,
+      name: r.name,
+      description: r.description,
+      html_url: r.html_url,
+      homepage: r.homepage,
+      language: r.language,
+      pushed_at: r.pushed_at,
+      fork: r.fork,
+      archived: r.archived,
+    }));
 }
 
 const INFO = new Map(

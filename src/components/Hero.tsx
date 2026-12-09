@@ -17,7 +17,13 @@ function Hero() {
       <motion.div className="hero-inner" style={{ y, opacity, scale }}>
         <motion.div
           initial={{ opacity: 0, scale: 0.8, filter: 'blur(14px)' }}
-          animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}
+          animate={{
+            opacity: 1,
+            scale: 1,
+            filter: 'blur(0px)',
+            // Drop the filter once done so the logo isn't kept on its own GPU layer.
+            transitionEnd: { filter: 'none' },
+          }}
           transition={{ duration: 1.2, ease: EASE }}
         >
           <Logo className="hero-logo" label={`${en.title} logo`} />
